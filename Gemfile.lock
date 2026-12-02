@@ -216,9 +216,9 @@ GEM
       concurrent-ruby (~> 1.0)
     uber (0.1.0)
     uri (1.1.2)
-    webmock (3.42.0)
+    webmock (4.0.0)
       addressable (>= 2.8.0)
-      crack (>= 0.3.2)
+      crack (>= 0.4.6)
       hashdiff (>= 0.4.0, < 2.0.0)
     webrick (1.9.0)
 
@@ -252,7 +252,7 @@ DEPENDENCIES
   sinatra (= 4.2.2)
   sinatra-activerecord (= 2.0.28)
   spot-gps (~> 0.3.1)
-  webmock (~> 3.42.0)
+  webmock (~> 4.0.0)
 
 RUBY VERSION
   ruby 4.0.9p0
