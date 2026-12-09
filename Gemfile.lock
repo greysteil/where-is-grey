@@ -133,10 +133,10 @@ GEM
     nokogiri (1.19.5-x86_64-linux-gnu)
       racc (~> 1.4)
     os (1.1.4)
-    pg (1.7.0)
-    pg (1.7.0-arm64-darwin)
-    pg (1.7.0-x86_64-darwin)
-    pg (1.7.0-x86_64-linux)
+    pg (1.7.1)
+    pg (1.7.1-arm64-darwin)
+    pg (1.7.1-x86_64-darwin)
+    pg (1.7.1-x86_64-linux)
     prism (2.1.0)
     prism (2.1.0-arm64-darwin)
     prism (2.1.0-x86_64-darwin)
@@ -239,7 +239,7 @@ DEPENDENCIES
   google-api-client (~> 0.53.0)
   mini_magick
   mutex_m
-  pg (~> 1.7.0)
+  pg (~> 1.7.1)
   prius (~> 6.0)
   pry
   puma
