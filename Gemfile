@@ -34,7 +34,7 @@ group :test do
   gem 'rspec-its'                    # Allows `its(:method) { ... }`
   gem 'rack-test'                    # Testing Sinatra
 
-  gem 'webmock', '~> 4.3.0'          # Mocking API calls
+  gem 'webmock', '~> 4.4.0'          # Mocking API calls
 
   gem 'factory_bot'                  # Quickly instantiate models
 
